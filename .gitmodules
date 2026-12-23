@@ -1,0 +1,15 @@
+[submodule "epics-base"]
+	path = epics-base
+	url = https://github.com/PinochetLab/epics-base
+[submodule "support/asyn"]
+	path = support/asyn
+	url = https://github.com/PinochetLab/asyn.git
+[submodule "support/modbus"]
+	path = support/modbus
+	url = https://github.com/PinochetLab/modbus.git
+[submodule "support/stream/StreamDevice"]
+	path = support/stream/StreamDevice
+	url = https://github.com/epics-modules/StreamDevice.git
+[submodule "support/StreamDevice"]
+	path = support/StreamDevice
+	url = https://github.com/PinochetLab/StreamDevice.git

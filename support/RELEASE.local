@@ -1,0 +1,9 @@
+EPICS_ROOT = /home/amvorobev/EPICS
+
+EPICS_BASE = $(EPICS_ROOT)/epics-base
+
+SUPPORT = ${EPICS_ROOT}/support
+
+ASYN = $(SUPPORT)/asyn
+MODBUS = $(SUPPORT)/modbus
+STREAM = $(SUPPORT)/StreamDevice

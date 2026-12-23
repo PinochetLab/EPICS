@@ -13,3 +13,6 @@
 [submodule "support/StreamDevice"]
 	path = support/StreamDevice
 	url = https://github.com/PinochetLab/StreamDevice.git
+[submodule "controllers/utilex-ioc"]
+	path = controllers/utilex-ioc
+	url = https://github.com/PinochetLab/utilex-ioc.git
